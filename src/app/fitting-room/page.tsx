@@ -136,9 +136,10 @@ function FittingRoomContent() {
 
     setLoading(true);
     try {
+      const garmentSourceUrl = customGarmentDataUrl || selectedProduct.tryOnImage || selectedProduct.images[0];
       const [modelB64, garmentB64] = await Promise.all([
         urlToBase64(selectedModelUrl),
-        urlToBase64(customGarmentDataUrl || selectedProduct.images[0]),
+        urlToBase64(garmentSourceUrl),
       ]);
       const poseSnap = mannequinRef.current?.captureSnapshot() || undefined;
       const currentPose = mannequinRef.current?.getPoseState() || poseState;
@@ -389,6 +390,11 @@ function FittingRoomContent() {
 
               <div className="aspect-[3/4] overflow-hidden bg-[#ede4d6] relative">
                 <img src={activeGarmentPreview} alt="Trang phục đang thử" className="w-full h-full object-cover" />
+                {!customGarmentDataUrl && selectedProduct.tryOnImage && (
+                  <span className="absolute top-3 left-3 px-2.5 py-1 bg-emerald-900/85 text-emerald-100 text-[10px] tracking-[0.14em] uppercase backdrop-blur-md">
+                    ✓ Đã Tách Nền Chuẩn AI
+                  </span>
+                )}
                 <div className="absolute bottom-0 inset-x-0 bg-gradient-to-t from-black/75 to-transparent p-4 text-white">
                   <p className="text-[10px] tracking-[0.2em] uppercase text-[#e5cfa9]">
                     {customGarmentDataUrl ? "Trang phục khách tải lên" : `${selectedProduct.brandLabel} · ${selectedProduct.sku}`}

@@ -32,7 +32,8 @@ async function runFreeOOTDiffusion(body: TryOnBody) {
   const garmentBlob = dataUrlToBlob(body.garmentImageBase64);
   const category = body.garmentCategory || "Dress";
 
-  const client = await Client.connect("levihsu/OOTDiffusion");
+  const hfToken = process.env.HF_TOKEN as `hf_${string}` | undefined;
+  const client = await Client.connect("levihsu/OOTDiffusion", hfToken ? { token: hfToken } : undefined);
   const result = await client.predict("/process_dc", {
     vton_img: modelBlob,
     garm_img: garmentBlob,

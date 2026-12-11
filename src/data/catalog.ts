@@ -18,6 +18,7 @@ export interface Product {
   description: string;
   highlights: string[];
   images: string[];
+  tryOnImage?: string;
 }
 
 export const BRAND_INFO = {
@@ -88,6 +89,7 @@ export const APPAREL_PRODUCTS: Product[] = [
       "Ship toàn quốc · Xem hàng tại nhà · Đổi size 7 ngày",
     ],
     images: [imgAt(djImgs, 0, "/media/du-jour/item-01.jpg"), imgAt(djImgs, 1, "/media/du-jour/item-02.jpg")],
+    tryOnImage: "/media/garments/moravella.jpg",
   },
   {
     id: "dj-jolina",
@@ -108,6 +110,7 @@ export const APPAREL_PRODUCTS: Product[] = [
       "Sản phẩm chính hãng tại dujour.vn & Showroom Tô Hiệu",
     ],
     images: [imgAt(djImgs, 2, "/media/du-jour/item-03.jpg"), imgAt(djImgs, 3, "/media/du-jour/item-04.jpg")],
+    tryOnImage: "/media/garments/jolina.jpg",
   },
   {
     id: "dj-gift-2010",
@@ -301,6 +304,7 @@ export const APPAREL_PRODUCTS: Product[] = [
       "Nhận may đo chuẩn xác theo số đo cá nhân",
     ],
     images: [imgAt(lmImgs, 6, "/media/lumiere/item-07.jpg"), imgAt(lmImgs, 7, "/media/lumiere/item-08.png")],
+    tryOnImage: "/media/garments/giardino.jpg",
   },
   {
     id: "ha-desert-ivory",
@@ -320,6 +324,7 @@ export const APPAREL_PRODUCTS: Product[] = [
       "Chất lụa crepe cao cấp tạo độ rủ hoàn hảo",
     ],
     images: [imgAt(lmImgs, 8, "/media/lumiere/item-09.png"), imgAt(lmImgs, 9, "/media/lumiere/item-10.png")],
+    tryOnImage: "/media/garments/solstice.jpg",
   },
   {
     id: "ha-the-art",
