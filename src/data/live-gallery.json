@@ -1,0 +1,273 @@
+{
+  "generatedAt": "2026-12-08T19:24:25.480Z",
+  "dateRange": "09/10/2026 – 09/12/2026",
+  "stats": {
+    "duJourImages": 29,
+    "lumiereImages": 36,
+    "nhangProducts": 132
+  },
+  "duJourHighRes": [
+    {
+      "src": "/media/live/du-jour/du-jour_0029_f1f2a217d7.jpg",
+      "sizeKB": 164
+    },
+    {
+      "src": "/media/live/du-jour/du-jour_0031_c8454569a3.jpg",
+      "sizeKB": 122
+    },
+    {
+      "src": "/media/live/du-jour/du-jour_0030_1100f4a46f.jpg",
+      "sizeKB": 72
+    },
+    {
+      "src": "/media/live/du-jour/du-jour_0002_3b7edbcc04.jpg",
+      "sizeKB": 55
+    },
+    {
+      "src": "/media/live/du-jour/du-jour_0002_b29926cc18.jpg",
+      "sizeKB": 55
+    },
+    {
+      "src": "/media/live/du-jour/du-jour_0038_7d873d67cb.jpg",
+      "sizeKB": 55
+    },
+    {
+      "src": "/media/live/du-jour/du-jour_0020_5249b65c2b.jpg",
+      "sizeKB": 47
+    },
+    {
+      "src": "/media/live/du-jour/du-jour_0022_bea45d5ad5.jpg",
+      "sizeKB": 43
+    },
+    {
+      "src": "/media/live/du-jour/du-jour_0020_b4765a7932.jpg",
+      "sizeKB": 32
+    },
+    {
+      "src": "/media/live/du-jour/du-jour_0028_ea7e256435.jpg",
+      "sizeKB": 32
+    },
+    {
+      "src": "/media/live/du-jour/du-jour_0021_5665aad4a4.jpg",
+      "sizeKB": 29
+    },
+    {
+      "src": "/media/live/du-jour/du-jour_0023_2698ca275d.jpg",
+      "sizeKB": 28
+    },
+    {
+      "src": "/media/live/du-jour/du-jour_0017_27942b64f0.jpg",
+      "sizeKB": 27
+    },
+    {
+      "src": "/media/live/du-jour/du-jour_0025_503888826f.jpg",
+      "sizeKB": 27
+    },
+    {
+      "src": "/media/live/du-jour/du-jour_0016_3236ca8ae7.jpg",
+      "sizeKB": 27
+    },
+    {
+      "src": "/media/live/du-jour/du-jour_0004_23bb30ba00.jpg",
+      "sizeKB": 24
+    },
+    {
+      "src": "/media/live/du-jour/du-jour_0004_2f897dd313.jpg",
+      "sizeKB": 24
+    },
+    {
+      "src": "/media/live/du-jour/du-jour_0026_a942879f0e.jpg",
+      "sizeKB": 23
+    },
+    {
+      "src": "/media/live/du-jour/du-jour_0018_977765f9c5.jpg",
+      "sizeKB": 23
+    },
+    {
+      "src": "/media/live/du-jour/du-jour_0017_578d3a3343.jpg",
+      "sizeKB": 23
+    },
+    {
+      "src": "/media/live/du-jour/du-jour_0014_242d8d3b60.jpg",
+      "sizeKB": 23
+    },
+    {
+      "src": "/media/live/du-jour/du-jour_0014_d7ee00ef18.jpg",
+      "sizeKB": 23
+    },
+    {
+      "src": "/media/live/du-jour/du-jour_0016_39587d4191.jpg",
+      "sizeKB": 21
+    },
+    {
+      "src": "/media/live/du-jour/du-jour_0024_8739503e15.jpg",
+      "sizeKB": 21
+    },
+    {
+      "src": "/media/live/du-jour/du-jour_0019_a892d5794c.jpg",
+      "sizeKB": 21
+    },
+    {
+      "src": "/media/live/du-jour/du-jour_0027_cb0c0cdd4c.jpg",
+      "sizeKB": 20
+    },
+    {
+      "src": "/media/live/du-jour/du-jour_0028_67e97f5b59.jpg",
+      "sizeKB": 19
+    },
+    {
+      "src": "/media/live/du-jour/du-jour_0018_5010f46703.jpg",
+      "sizeKB": 19
+    },
+    {
+      "src": "/media/live/du-jour/du-jour_0026_17a5df34e8.jpg",
+      "sizeKB": 19
+    }
+  ],
+  "lumiereHighRes": [
+    {
+      "src": "/media/live/lumiere/lumiere-des-liin_0071_880acf5959.png",
+      "sizeKB": 94
+    },
+    {
+      "src": "/media/live/lumiere/lumiere-des-liin_0070_9f5cfa48c8.png",
+      "sizeKB": 87
+    },
+    {
+      "src": "/media/live/lumiere/lumiere-des-liin_0005_9ec04a82a5.png",
+      "sizeKB": 80
+    },
+    {
+      "src": "/media/live/lumiere/lumiere-des-liin_0007_011dd32092.png",
+      "sizeKB": 80
+    },
+    {
+      "src": "/media/live/lumiere/lumiere-des-liin_0008_b89f97670f.png",
+      "sizeKB": 60
+    },
+    {
+      "src": "/media/live/lumiere/lumiere-des-liin_0010_9f4304c39a.png",
+      "sizeKB": 60
+    },
+    {
+      "src": "/media/live/lumiere/lumiere-des-liin_0069_822d8eb74b.png",
+      "sizeKB": 59
+    },
+    {
+      "src": "/media/live/lumiere/lumiere-des-liin_0006_e89f9bd21f.png",
+      "sizeKB": 56
+    },
+    {
+      "src": "/media/live/lumiere/lumiere-des-liin_0008_4b5d83def2.png",
+      "sizeKB": 56
+    },
+    {
+      "src": "/media/live/lumiere/lumiere-des-liin_0024_6b011e974d.png",
+      "sizeKB": 52
+    },
+    {
+      "src": "/media/live/lumiere/lumiere-des-liin_0009_3aa0e27c0d.png",
+      "sizeKB": 51
+    },
+    {
+      "src": "/media/live/lumiere/lumiere-des-liin_0011_c7e98ad0f1.png",
+      "sizeKB": 51
+    },
+    {
+      "src": "/media/live/lumiere/lumiere-des-liin_0007_680fc8ccbb.png",
+      "sizeKB": 42
+    },
+    {
+      "src": "/media/live/lumiere/lumiere-des-liin_0009_c3bc300904.png",
+      "sizeKB": 42
+    },
+    {
+      "src": "/media/live/lumiere/lumiere-des-liin_0029_d40a025486.jpg",
+      "sizeKB": 41
+    },
+    {
+      "src": "/media/live/lumiere/lumiere-des-liin_0002_67a17adae8.jpg",
+      "sizeKB": 40
+    },
+    {
+      "src": "/media/live/lumiere/lumiere-des-liin_0002_aa499e9298.jpg",
+      "sizeKB": 40
+    },
+    {
+      "src": "/media/live/lumiere/lumiere-des-liin_0006_1ee5caa87b.png",
+      "sizeKB": 38
+    },
+    {
+      "src": "/media/live/lumiere/lumiere-des-liin_0039_72c294dcd9.jpg",
+      "sizeKB": 37
+    },
+    {
+      "src": "/media/live/lumiere/lumiere-des-liin_0003_bba18f67af.png",
+      "sizeKB": 37
+    },
+    {
+      "src": "/media/live/lumiere/lumiere-des-liin_0004_6001f776fc.png",
+      "sizeKB": 37
+    },
+    {
+      "src": "/media/live/lumiere/lumiere-des-liin_0026_031b2162b1.png",
+      "sizeKB": 35
+    },
+    {
+      "src": "/media/live/lumiere/lumiere-des-liin_0060_15553927d0.jpg",
+      "sizeKB": 35
+    },
+    {
+      "src": "/media/live/lumiere/lumiere-des-liin_0004_a37e831766.png",
+      "sizeKB": 34
+    },
+    {
+      "src": "/media/live/lumiere/lumiere-des-liin_0056_edfd49bb00.jpg",
+      "sizeKB": 32
+    },
+    {
+      "src": "/media/live/lumiere/lumiere-des-liin_0005_2829f5b0dc.png",
+      "sizeKB": 32
+    },
+    {
+      "src": "/media/live/lumiere/lumiere-des-liin_0036_07ef010094.jpg",
+      "sizeKB": 32
+    },
+    {
+      "src": "/media/live/lumiere/lumiere-des-liin_0020_2ff2df4c16.jpg",
+      "sizeKB": 32
+    },
+    {
+      "src": "/media/live/lumiere/lumiere-des-liin_0038_83b242b655.jpg",
+      "sizeKB": 31
+    },
+    {
+      "src": "/media/live/lumiere/lumiere-des-liin_0037_153e36eff4.jpg",
+      "sizeKB": 30
+    },
+    {
+      "src": "/media/live/lumiere/lumiere-des-liin_0022_a12fb0038b.jpg",
+      "sizeKB": 30
+    },
+    {
+      "src": "/media/live/lumiere/lumiere-des-liin_0055_97e7c85dcc.jpg",
+      "sizeKB": 30
+    },
+    {
+      "src": "/media/live/lumiere/lumiere-des-liin_0023_175365049f.jpg",
+      "sizeKB": 29
+    },
+    {
+      "src": "/media/live/lumiere/lumiere-des-liin_0059_2dccbc9c73.jpg",
+      "sizeKB": 28
+    },
+    {
+      "src": "/media/live/lumiere/lumiere-des-liin_0057_42c8a8563f.jpg",
+      "sizeKB": 28
+    },
+    {
+      "src": "/media/live/lumiere/lumiere-des-liin_0021_ebc750f59b.jpg",
+      "sizeKB": 27
+    }
+  ]
+}
